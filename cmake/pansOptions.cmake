@@ -4,7 +4,7 @@ target_compile_options(pans_options INTERFACE
     # GCC 通用选项
     $<$<OR:$<CXX_COMPILER_ID:GNU>,$<CXX_COMPILER_ID:Clang>>:
         -Wall
-        -Wextre
+        -Wextra
         -Wpedantic
         -fno-strict-aliasing
     >
